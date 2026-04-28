@@ -1,0 +1,6 @@
+{
+  "name": "My Attendance & Salary",
+  "description": "A comprehensive offline attendance and salary tracker with overtime and extra duty calculations, salary slip generation, and event reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Space+Grotesk:wght@300;500;700&family=JetBrains+Mono:wght@700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-bg-dark: #0a0f1d;
+  --color-surface-dark: #121826;
+  --color-header-dark: #0a0f1d;
+  --color-border-dark: rgba(255, 255, 255, 0.08);
+  --color-text-primary: #f8fafc;
+  --color-text-muted: #94a3b8;
+  --color-emerald-accent: #10b981;
+  --color-rose-accent: #f43f5e;
+  --color-blue-accent: #3b82f6;
+
+  --tracking-tightest: -0.05em;
+  --tracking-widest: 0.25em;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-text-primary antialiased font-sans;
+  }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pdf-safe-colors, .pdf-safe-colors * {
+  color: #000000 !important;
+  border-color: #000000 !important;
+  background-color: #ffffff !important;
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+    color: black !important;
+  }
+  @page {
+    margin: 20mm;
+  }
+}
+
+.print-only {
+  display: none;
+}
